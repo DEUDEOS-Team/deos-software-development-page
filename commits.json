@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T09:01:53.605968+00:00",
+  "generated_at": "2026-11-30T22:31:34.242768+00:00",
   "commits": {
     "FW": {
-      "hash": "b4c06a4",
+      "hash": "fccb25d",
       "author": "emirarkali",
-      "msg": "style(main_node): format CalibrationManager sources",
-      "date": "2026-11-30T00:56:21Z"
+      "msg": "docs: replace state machine TODO plan with detailed implementation walkthrough",
+      "date": "2026-11-30T21:10:53Z"
     },
     "CORE": {
-      "hash": "ef5ee64",
+      "hash": "dbb2f1e",
       "author": "emirarkali",
-      "msg": "feat(storage): add optional Zephyr NVS + CRC32 storage helper",
-      "date": "2026-11-30T00:37:22Z"
+      "msg": "feat(core): wire CRITICAL fault auto-broadcast, dispatch, and deos_cal into deos_state",
+      "date": "2026-11-30T20:50:26Z"
     },
     "PROTO": {
       "hash": "3993f19",
@@ -26,10 +26,10 @@
       "date": "2026-10-22T16:45:20Z"
     },
     "DOCS": {
-      "hash": "2dcd72a",
+      "hash": "acf2749",
       "author": "emirarkali",
-      "msg": "docs(icd): add Calibration Service ICD (DOC-ICD-SRV-CAL-013)",
-      "date": "2026-11-30T00:11:25Z"
+      "msg": "docs(icd): add 7x7 state transition matrix and fail-safe rules to Core ICD",
+      "date": "2026-11-30T20:53:13Z"
     },
     "GCS": {
       "hash": "d6043ed",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "63a5bf7",
+      "hash": "67e600b",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-11-30T00:40:54Z"
+      "date": "2026-11-30T09:01:53Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,10 +62,10 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "b4c06a4",
+      "hash": "3ca53a8",
       "author": "emirarkali",
-      "msg": "style(main_node): format CalibrationManager sources",
-      "date": "2026-11-30T00:56:21Z"
+      "msg": "feat(main_node): migrate to deos_state with Latched SAFE/FAULT and fail-safe NetworkMonitor",
+      "date": "2026-11-30T20:53:59Z"
     },
     "LORA": {
       "hash": "88504d9",
@@ -80,10 +80,10 @@
       "date": "2026-10-22T16:45:20Z"
     },
     "TRACTION": {
-      "hash": "5df47b2",
+      "hash": "0336cf6",
       "author": "emirarkali",
-      "msg": "feat(traction): add CALIBRATING drive interlock and throttle-zero NVS template",
-      "date": "2026-11-30T00:47:17Z"
+      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
+      "date": "2026-11-30T20:53:59Z"
     },
     "BRAKE": {
       "hash": "1fed144",
@@ -98,22 +98,22 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "BMS_GW": {
-      "hash": "9beea68",
+      "hash": "0336cf6",
       "author": "emirarkali",
-      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
-      "date": "2026-11-30T00:21:04Z"
+      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
+      "date": "2026-11-30T20:53:59Z"
     },
     "BMS1": {
-      "hash": "9beea68",
+      "hash": "0336cf6",
       "author": "emirarkali",
-      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
-      "date": "2026-11-30T00:21:04Z"
+      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
+      "date": "2026-11-30T20:53:59Z"
     },
     "BMS2": {
-      "hash": "9beea68",
+      "hash": "0336cf6",
       "author": "emirarkali",
-      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
-      "date": "2026-11-30T00:21:04Z"
+      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
+      "date": "2026-11-30T20:53:59Z"
     }
   }
 }
