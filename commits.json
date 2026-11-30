@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T00:40:54.506501+00:00",
+  "generated_at": "2026-11-30T09:01:53.605968+00:00",
   "commits": {
     "FW": {
-      "hash": "9beea68",
+      "hash": "b4c06a4",
       "author": "emirarkali",
-      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
-      "date": "2026-11-30T00:21:04Z"
+      "msg": "style(main_node): format CalibrationManager sources",
+      "date": "2026-11-30T00:56:21Z"
     },
     "CORE": {
-      "hash": "bdf6037",
+      "hash": "ef5ee64",
       "author": "emirarkali",
-      "msg": "feat(cal): implement deos_cal runtime engine and wire into deos_core",
-      "date": "2026-11-30T00:19:37Z"
+      "msg": "feat(storage): add optional Zephyr NVS + CRC32 storage helper",
+      "date": "2026-11-30T00:37:22Z"
     },
     "PROTO": {
       "hash": "3993f19",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "ab992a1",
+      "hash": "63a5bf7",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-11-29T18:29:18Z"
+      "date": "2026-11-30T00:40:54Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,10 +62,10 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "9beea68",
+      "hash": "b4c06a4",
       "author": "emirarkali",
-      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
-      "date": "2026-11-30T00:21:04Z"
+      "msg": "style(main_node): format CalibrationManager sources",
+      "date": "2026-11-30T00:56:21Z"
     },
     "LORA": {
       "hash": "88504d9",
@@ -80,10 +80,10 @@
       "date": "2026-10-22T16:45:20Z"
     },
     "TRACTION": {
-      "hash": "9beea68",
+      "hash": "5df47b2",
       "author": "emirarkali",
-      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
-      "date": "2026-11-30T00:21:04Z"
+      "msg": "feat(traction): add CALIBRATING drive interlock and throttle-zero NVS template",
+      "date": "2026-11-30T00:47:17Z"
     },
     "BRAKE": {
       "hash": "1fed144",
