@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T18:29:18.425191+00:00",
+  "generated_at": "2026-11-30T00:40:54.506501+00:00",
   "commits": {
     "FW": {
-      "hash": "560c6a5",
+      "hash": "9beea68",
       "author": "emirarkali",
-      "msg": "chore(core): bump deos_core for single-line router logging",
-      "date": "2026-11-26T22:57:52Z"
+      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
+      "date": "2026-11-30T00:21:04Z"
     },
     "CORE": {
-      "hash": "c0051b7",
+      "hash": "bdf6037",
       "author": "emirarkali",
-      "msg": "fix(router): log each routed message once at dispatch/forward point",
-      "date": "2026-11-26T22:57:06Z"
+      "msg": "feat(cal): implement deos_cal runtime engine and wire into deos_core",
+      "date": "2026-11-30T00:19:37Z"
     },
     "PROTO": {
-      "hash": "0ebda91",
+      "hash": "3993f19",
       "author": "emirarkali",
-      "msg": "docs(protocol): add comprehensive USAGE_GUIDE.md for Python, C/C++, registry and global faults",
-      "date": "2026-11-26T02:56:38Z"
+      "msg": "feat(protocol): add calibration name helpers, Python bindings, and unit tests",
+      "date": "2026-11-30T00:11:03Z"
     },
     "CAN": {
       "hash": "8199e1a",
@@ -26,16 +26,16 @@
       "date": "2026-10-22T16:45:20Z"
     },
     "DOCS": {
-      "hash": "30ddf58",
+      "hash": "2dcd72a",
       "author": "emirarkali",
-      "msg": "docs(icd): update all ICDs to v1.2 (0x12), global fault registry, SSOT architecture and rebuild PDFs",
-      "date": "2026-11-26T02:14:56Z"
+      "msg": "docs(icd): add Calibration Service ICD (DOC-ICD-SRV-CAL-013)",
+      "date": "2026-11-30T00:11:25Z"
     },
     "GCS": {
-      "hash": "eff430d",
+      "hash": "d6043ed",
       "author": "Alper Bora",
-      "msg": "updated .gitignore",
-      "date": "2026-11-26T17:01:44Z"
+      "msg": "refactor(traction,web-ui): remove unused N/D/R/P gear selection from telemetry and UI",
+      "date": "2026-11-29T20:11:47Z"
     },
     "ROS": {
       "hash": "f245324",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "3791c0b",
+      "hash": "ab992a1",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-11-29T09:49:31Z"
+      "date": "2026-11-29T18:29:18Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,10 +62,10 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "96b42a0",
+      "hash": "9beea68",
       "author": "emirarkali",
-      "msg": "chore(firmware): sync v1.2 protocol/core/docs submodules, remove legacy forwarder paths and adopt global fault IDs",
-      "date": "2026-11-26T02:15:15Z"
+      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
+      "date": "2026-11-30T00:21:04Z"
     },
     "LORA": {
       "hash": "88504d9",
@@ -80,10 +80,10 @@
       "date": "2026-10-22T16:45:20Z"
     },
     "TRACTION": {
-      "hash": "96b42a0",
+      "hash": "9beea68",
       "author": "emirarkali",
-      "msg": "chore(firmware): sync v1.2 protocol/core/docs submodules, remove legacy forwarder paths and adopt global fault IDs",
-      "date": "2026-11-26T02:15:15Z"
+      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
+      "date": "2026-11-30T00:21:04Z"
     },
     "BRAKE": {
       "hash": "1fed144",
@@ -98,22 +98,22 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "BMS_GW": {
-      "hash": "96b42a0",
+      "hash": "9beea68",
       "author": "emirarkali",
-      "msg": "chore(firmware): sync v1.2 protocol/core/docs submodules, remove legacy forwarder paths and adopt global fault IDs",
-      "date": "2026-11-26T02:15:15Z"
+      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
+      "date": "2026-11-30T00:21:04Z"
     },
     "BMS1": {
-      "hash": "96b42a0",
+      "hash": "9beea68",
       "author": "emirarkali",
-      "msg": "chore(firmware): sync v1.2 protocol/core/docs submodules, remove legacy forwarder paths and adopt global fault IDs",
-      "date": "2026-11-26T02:15:15Z"
+      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
+      "date": "2026-11-30T00:21:04Z"
     },
     "BMS2": {
-      "hash": "96b42a0",
+      "hash": "9beea68",
       "author": "emirarkali",
-      "msg": "chore(firmware): sync v1.2 protocol/core/docs submodules, remove legacy forwarder paths and adopt global fault IDs",
-      "date": "2026-11-26T02:15:15Z"
+      "msg": "chore(core): integrate deos_cal engine from deos_core into firmware apps",
+      "date": "2026-11-30T00:21:04Z"
     }
   }
 }
