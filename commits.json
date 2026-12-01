@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T22:31:34.242768+00:00",
+  "generated_at": "2026-12-01T11:12:49.990056+00:00",
   "commits": {
     "FW": {
-      "hash": "fccb25d",
-      "author": "emirarkali",
-      "msg": "docs: replace state machine TODO plan with detailed implementation walkthrough",
-      "date": "2026-11-30T21:10:53Z"
+      "hash": "179e7ef",
+      "author": "SepiJzadeh",
+      "msg": "Merge pull request #17 from DEUDEOS-Team/CAN_Diagnostics_App",
+      "date": "2026-12-01T06:15:31Z"
     },
     "CORE": {
       "hash": "dbb2f1e",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "67e600b",
+      "hash": "c8acfd5",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-11-30T09:01:53Z"
+      "date": "2026-11-30T22:31:34Z"
     },
     "RPI": {
       "hash": "2e6645f",
