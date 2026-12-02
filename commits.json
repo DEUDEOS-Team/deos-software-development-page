@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:12:49.990056+00:00",
+  "generated_at": "2026-12-02T09:02:46.396295+00:00",
   "commits": {
     "FW": {
       "hash": "179e7ef",
@@ -32,10 +32,10 @@
       "date": "2026-11-30T20:53:13Z"
     },
     "GCS": {
-      "hash": "d6043ed",
+      "hash": "76430e0",
       "author": "Alper Bora",
-      "msg": "refactor(traction,web-ui): remove unused N/D/R/P gear selection from telemetry and UI",
-      "date": "2026-11-29T20:11:47Z"
+      "msg": "removed TX LORA badge from log screen",
+      "date": "2026-12-01T14:49:20Z"
     },
     "ROS": {
       "hash": "f245324",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "c8acfd5",
+      "hash": "1cb61fb",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-11-30T22:31:34Z"
+      "date": "2026-12-01T11:12:50Z"
     },
     "RPI": {
       "hash": "2e6645f",
