@@ -2,7 +2,7 @@ name: Update Ecosystem Commits
 
 on:
   schedule:
-    - cron: '*/15 * * * *' # Her 15 dakikada bir otomatik çalışır
+    - cron: '7,22,37,52 * * * *' # Saat başındaki yoğunluğu azaltmak için 15 dakikada bir, 7 dakika kaydırılmış
   push:
     branches:
       - main
