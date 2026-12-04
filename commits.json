@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-03T11:33:34.324196+00:00",
+  "generated_at": "2026-12-04T10:19:58.977864+00:00",
   "commits": {
     "FW": {
-      "hash": "179e7ef",
-      "author": "SepiJzadeh",
-      "msg": "Merge pull request #17 from DEUDEOS-Team/CAN_Diagnostics_App",
-      "date": "2026-12-01T06:15:31Z"
+      "hash": "6db79b6",
+      "author": "emirarkali",
+      "msg": "fix(acl,core): restrict SET_STATE(SAFE) to operator nodes only; allow FAULT from any node",
+      "date": "2026-12-04T00:46:22Z"
     },
     "CORE": {
-      "hash": "dbb2f1e",
+      "hash": "4520480",
       "author": "emirarkali",
-      "msg": "feat(core): wire CRITICAL fault auto-broadcast, dispatch, and deos_cal into deos_state",
-      "date": "2026-11-30T20:50:26Z"
+      "msg": "fix(state): restrict DEOS_STATE_SAFE to operator nodes and MAIN_STM32; allow FAULT from any node",
+      "date": "2026-12-04T00:45:57Z"
     },
     "PROTO": {
-      "hash": "3993f19",
+      "hash": "cd445cc",
       "author": "emirarkali",
-      "msg": "feat(protocol): add calibration name helpers, Python bindings, and unit tests",
-      "date": "2026-11-30T00:11:03Z"
+      "msg": "feat(icd): add safety, autonomy timeout, router ACL, and CAN emergency queue fault IDs",
+      "date": "2026-12-04T00:43:36Z"
     },
     "CAN": {
-      "hash": "8199e1a",
+      "hash": "6ac5797",
       "author": "emirarkali",
-      "msg": "feat(can): enable debug logging and print TX success and RX frame IDs",
-      "date": "2026-10-22T16:45:20Z"
+      "msg": "feat(can): raise DEOS_FAULT_CAN_EMERG_TX_QUEUE_FULL when emergency TX queue saturates",
+      "date": "2026-12-04T00:43:40Z"
     },
     "DOCS": {
-      "hash": "acf2749",
+      "hash": "de9c1ed",
       "author": "emirarkali",
-      "msg": "docs(icd): add 7x7 state transition matrix and fail-safe rules to Core ICD",
-      "date": "2026-11-30T20:53:13Z"
+      "msg": "docs(icd): document new safety/ACL/CAN emergency faults and calibration fault block",
+      "date": "2026-12-04T00:43:43Z"
     },
     "GCS": {
       "hash": "76430e0",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "5922b32",
-      "author": "github-actions[bot]",
-      "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-02T09:02:46Z"
+      "hash": "7b96344",
+      "author": "emirarkali",
+      "msg": "ci: offset scheduled portal sync",
+      "date": "2026-12-03T20:14:39Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,28 +62,28 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "3ca53a8",
+      "hash": "6db79b6",
       "author": "emirarkali",
-      "msg": "feat(main_node): migrate to deos_state with Latched SAFE/FAULT and fail-safe NetworkMonitor",
-      "date": "2026-11-30T20:53:59Z"
+      "msg": "fix(acl,core): restrict SET_STATE(SAFE) to operator nodes only; allow FAULT from any node",
+      "date": "2026-12-04T00:46:22Z"
     },
     "LORA": {
-      "hash": "88504d9",
+      "hash": "1af3c50",
       "author": "emirarkali",
-      "msg": "fix(main_node): fix stack overflow in lora rx, add get_state handler, and bump core/can submodules",
-      "date": "2026-10-22T16:00:57Z"
+      "msg": "refactor(main_node): complete OOP/SOLID polish (copy guards, private callbacks, unified composition)",
+      "date": "2026-12-03T23:42:28Z"
     },
     "CAN_BUS": {
-      "hash": "8199e1a",
+      "hash": "6ac5797",
       "author": "emirarkali",
-      "msg": "feat(can): enable debug logging and print TX success and RX frame IDs",
-      "date": "2026-10-22T16:45:20Z"
+      "msg": "feat(can): raise DEOS_FAULT_CAN_EMERG_TX_QUEUE_FULL when emergency TX queue saturates",
+      "date": "2026-12-04T00:43:40Z"
     },
     "TRACTION": {
-      "hash": "0336cf6",
+      "hash": "b45330f",
       "author": "emirarkali",
-      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
-      "date": "2026-11-30T20:53:59Z"
+      "msg": "feat(main_node): refactor NetworkMonitor with ACK-gated discovery, arming gate, and FAULT-only recovery watchdog",
+      "date": "2026-12-03T21:57:55Z"
     },
     "BRAKE": {
       "hash": "1fed144",
