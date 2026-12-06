@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:29:20.928977+00:00",
+  "generated_at": "2026-12-06T23:37:19.661017+00:00",
   "commits": {
     "FW": {
       "hash": "6db79b6",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "325fe84",
+      "hash": "3d63f3e",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-06T08:44:46Z"
+      "date": "2026-12-06T17:29:20Z"
     },
     "RPI": {
       "hash": "2e6645f",
