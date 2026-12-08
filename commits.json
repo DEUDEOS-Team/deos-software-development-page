@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T05:23:15.699426+00:00",
+  "generated_at": "2026-12-08T17:06:17.254039+00:00",
   "commits": {
     "FW": {
-      "hash": "6db79b6",
+      "hash": "bb42a2d",
       "author": "emirarkali",
-      "msg": "fix(acl,core): restrict SET_STATE(SAFE) to operator nodes only; allow FAULT from any node",
-      "date": "2026-12-04T00:46:22Z"
+      "msg": "chore(submodules): sync deos_core and deos_transport_can hosted-node CAN RX filter fix",
+      "date": "2026-12-08T15:51:40Z"
     },
     "CORE": {
-      "hash": "4520480",
+      "hash": "dd4666b",
       "author": "emirarkali",
-      "msg": "fix(state): restrict DEOS_STATE_SAFE to operator nodes and MAIN_STM32; allow FAULT from any node",
-      "date": "2026-12-04T00:45:57Z"
+      "msg": "feat(core): expose deos_get_local_nodes in public deos.h for transport RX filtering",
+      "date": "2026-12-08T15:00:32Z"
     },
     "PROTO": {
       "hash": "cd445cc",
@@ -20,10 +20,10 @@
       "date": "2026-12-04T00:43:36Z"
     },
     "CAN": {
-      "hash": "6ac5797",
+      "hash": "9347dfa",
       "author": "emirarkali",
-      "msg": "feat(can): raise DEOS_FAULT_CAN_EMERG_TX_QUEUE_FULL when emergency TX queue saturates",
-      "date": "2026-12-04T00:43:40Z"
+      "msg": "fix(can): install hardware RX filters for all registered hosted local nodes",
+      "date": "2026-12-08T15:00:34Z"
     },
     "DOCS": {
       "hash": "de9c1ed",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "bd1567f",
+      "hash": "a5be220",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-07T16:26:28Z"
+      "date": "2026-12-08T05:23:15Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -74,10 +74,10 @@
       "date": "2026-12-03T23:42:28Z"
     },
     "CAN_BUS": {
-      "hash": "6ac5797",
+      "hash": "9347dfa",
       "author": "emirarkali",
-      "msg": "feat(can): raise DEOS_FAULT_CAN_EMERG_TX_QUEUE_FULL when emergency TX queue saturates",
-      "date": "2026-12-04T00:43:40Z"
+      "msg": "fix(can): install hardware RX filters for all registered hosted local nodes",
+      "date": "2026-12-08T15:00:34Z"
     },
     "TRACTION": {
       "hash": "b45330f",
