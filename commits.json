@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T17:06:17.254039+00:00",
+  "generated_at": "2026-12-09T02:31:45.779048+00:00",
   "commits": {
     "FW": {
-      "hash": "bb42a2d",
+      "hash": "1798bdb",
       "author": "emirarkali",
-      "msg": "chore(submodules): sync deos_core and deos_transport_can hosted-node CAN RX filter fix",
-      "date": "2026-12-08T15:51:40Z"
+      "msg": "refactor(main_node): move RPi gate to READY->ACTIVE, add MANUAL ERROR/WARNING diagnostics, keep router commands non-blocking",
+      "date": "2026-12-08T22:47:43Z"
     },
     "CORE": {
-      "hash": "dd4666b",
+      "hash": "3891556",
       "author": "emirarkali",
-      "msg": "feat(core): expose deos_get_local_nodes in public deos.h for transport RX filtering",
-      "date": "2026-12-08T15:00:32Z"
+      "msg": "fix(state): guarantee SAFE transition and broadcast on E-STOP even if fault table is full",
+      "date": "2026-12-08T21:26:16Z"
     },
     "PROTO": {
       "hash": "cd445cc",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "a5be220",
+      "hash": "0800a09",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-08T05:23:15Z"
+      "date": "2026-12-08T17:06:17Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,10 +62,10 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "6db79b6",
+      "hash": "1798bdb",
       "author": "emirarkali",
-      "msg": "fix(acl,core): restrict SET_STATE(SAFE) to operator nodes only; allow FAULT from any node",
-      "date": "2026-12-04T00:46:22Z"
+      "msg": "refactor(main_node): move RPi gate to READY->ACTIVE, add MANUAL ERROR/WARNING diagnostics, keep router commands non-blocking",
+      "date": "2026-12-08T22:47:43Z"
     },
     "LORA": {
       "hash": "1af3c50",
@@ -80,10 +80,10 @@
       "date": "2026-12-08T15:00:34Z"
     },
     "TRACTION": {
-      "hash": "b45330f",
+      "hash": "0f6394e",
       "author": "emirarkali",
-      "msg": "feat(main_node): refactor NetworkMonitor with ACK-gated discovery, arming gate, and FAULT-only recovery watchdog",
-      "date": "2026-12-03T21:57:55Z"
+      "msg": "feat(apps): centralize endpoint SET_STATE + SAFE allowlist in vehicle/safety_config.h",
+      "date": "2026-12-08T21:26:52Z"
     },
     "BRAKE": {
       "hash": "1fed144",
