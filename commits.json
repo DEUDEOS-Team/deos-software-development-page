@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T15:55:33.266855+00:00",
+  "generated_at": "2026-12-16T23:00:38.168903+00:00",
   "commits": {
     "FW": {
-      "hash": "9d071be",
-      "author": "emirarkali",
-      "msg": "feat(diagnosis_active_node): poll GET_FAULTS from IMU and MAIN_STM32 periodically",
-      "date": "2026-12-15T16:59:21Z"
+      "hash": "bd9af4f",
+      "author": "SepiJzadeh",
+      "msg": "refactor(steering): replace PID loop with simple bench-test placeholder on main",
+      "date": "2026-12-16T19:32:34Z"
     },
     "CORE": {
       "hash": "3891556",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "66e73bc",
+      "hash": "6018161",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-16T05:06:19Z"
+      "date": "2026-12-16T15:55:33Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -92,10 +92,10 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "STEERING": {
-      "hash": "16c5d7f",
+      "hash": "bd9af4f",
       "author": "SepiJzadeh",
-      "msg": "refactor(steering): convert to C++17 SOLID architecture with HAL isolation",
-      "date": "2026-12-15T15:03:14Z"
+      "msg": "refactor(steering): replace PID loop with simple bench-test placeholder on main",
+      "date": "2026-12-16T19:32:34Z"
     },
     "BMS_GW": {
       "hash": "0336cf6",
