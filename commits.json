@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T11:20:50.332964+00:00",
+  "generated_at": "2026-12-16T05:06:19.473681+00:00",
   "commits": {
     "FW": {
-      "hash": "1798bdb",
+      "hash": "9d071be",
       "author": "emirarkali",
-      "msg": "refactor(main_node): move RPi gate to READY->ACTIVE, add MANUAL ERROR/WARNING diagnostics, keep router commands non-blocking",
-      "date": "2026-12-08T22:47:43Z"
+      "msg": "feat(diagnosis_active_node): poll GET_FAULTS from IMU and MAIN_STM32 periodically",
+      "date": "2026-12-15T16:59:21Z"
     },
     "CORE": {
       "hash": "3891556",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "61181ac",
+      "hash": "1601f35",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-14T13:53:57Z"
+      "date": "2026-12-15T11:20:50Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,10 +62,10 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "1798bdb",
+      "hash": "f6f059e",
       "author": "emirarkali",
-      "msg": "refactor(main_node): move RPi gate to READY->ACTIVE, add MANUAL ERROR/WARNING diagnostics, keep router commands non-blocking",
-      "date": "2026-12-08T22:47:43Z"
+      "msg": "feat(diag): authorize DIAG_TOOL on main_node CAN-FD and add active diagnosis_active_node with IMU subscription",
+      "date": "2026-12-15T16:13:15Z"
     },
     "LORA": {
       "hash": "1af3c50",
@@ -92,10 +92,10 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "STEERING": {
-      "hash": "1fed144",
-      "author": "emirarkali",
-      "msg": "refactor: apply standardized overlay architecture to all apps",
-      "date": "2026-10-07T12:18:59Z"
+      "hash": "16c5d7f",
+      "author": "SepiJzadeh",
+      "msg": "refactor(steering): convert to C++17 SOLID architecture with HAL isolation",
+      "date": "2026-12-15T15:03:14Z"
     },
     "BMS_GW": {
       "hash": "0336cf6",
