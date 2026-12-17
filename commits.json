@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T03:10:41.839009+00:00",
+  "generated_at": "2026-12-17T10:04:48.742643+00:00",
   "commits": {
     "FW": {
-      "hash": "bd9af4f",
+      "hash": "016c5d6",
       "author": "SepiJzadeh",
-      "msg": "refactor(steering): replace PID loop with simple bench-test placeholder on main",
-      "date": "2026-12-16T19:32:34Z"
+      "msg": "chore(steering): adopt canonical ICD parameter/fault IDs and bump protocol/docs submodules",
+      "date": "2026-12-17T06:52:40Z"
     },
     "CORE": {
       "hash": "3891556",
@@ -14,10 +14,10 @@
       "date": "2026-12-08T21:26:16Z"
     },
     "PROTO": {
-      "hash": "cd445cc",
-      "author": "emirarkali",
-      "msg": "feat(icd): add safety, autonomy timeout, router ACL, and CAN emergency queue fault IDs",
-      "date": "2026-12-04T00:43:36Z"
+      "hash": "175a729",
+      "author": "SepiJzadeh",
+      "msg": "feat(icd): add steering parameter IDs (0x0020-0x0022) and fault IDs (0x0200-0x0205)",
+      "date": "2026-12-17T06:52:23Z"
     },
     "CAN": {
       "hash": "9347dfa",
@@ -26,10 +26,10 @@
       "date": "2026-12-08T15:00:34Z"
     },
     "DOCS": {
-      "hash": "de9c1ed",
-      "author": "emirarkali",
-      "msg": "docs(icd): document new safety/ACL/CAN emergency faults and calibration fault block",
-      "date": "2026-12-04T00:43:43Z"
+      "hash": "ef5a459",
+      "author": "SepiJzadeh",
+      "msg": "docs(icd): document steering mechanical params (0x0020-0x0022) and fault IDs (0x0200-0x0205)",
+      "date": "2026-12-17T06:52:25Z"
     },
     "GCS": {
       "hash": "76430e0",
@@ -50,10 +50,10 @@
       "date": "2026-11-26T22:45:48Z"
     },
     "PORTAL": {
-      "hash": "19a23f8",
+      "hash": "e0699ff",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-16T23:00:38Z"
+      "date": "2026-12-17T03:10:41Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -92,10 +92,10 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "STEERING": {
-      "hash": "bd9af4f",
+      "hash": "016c5d6",
       "author": "SepiJzadeh",
-      "msg": "refactor(steering): replace PID loop with simple bench-test placeholder on main",
-      "date": "2026-12-16T19:32:34Z"
+      "msg": "chore(steering): adopt canonical ICD parameter/fault IDs and bump protocol/docs submodules",
+      "date": "2026-12-17T06:52:40Z"
     },
     "BMS_GW": {
       "hash": "0336cf6",
