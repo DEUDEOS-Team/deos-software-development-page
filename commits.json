@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T10:04:48.742643+00:00",
+  "generated_at": "2026-12-17T16:28:26.518570+00:00",
   "commits": {
     "FW": {
-      "hash": "016c5d6",
+      "hash": "e621baa",
       "author": "SepiJzadeh",
-      "msg": "chore(steering): adopt canonical ICD parameter/fault IDs and bump protocol/docs submodules",
-      "date": "2026-12-17T06:52:40Z"
+      "msg": "feat(diag): align diagnosis bridge and web UI with DEOS Linker L2 framing",
+      "date": "2026-12-17T15:19:00Z"
     },
     "CORE": {
       "hash": "3891556",
@@ -32,28 +32,28 @@
       "date": "2026-12-17T06:52:25Z"
     },
     "GCS": {
-      "hash": "76430e0",
+      "hash": "3eb8b9e",
       "author": "Alper Bora",
-      "msg": "removed TX LORA badge from log screen",
-      "date": "2026-12-01T14:49:20Z"
+      "msg": "feat(linker,web-ui): add dynamic TTY port discovery and live port selector",
+      "date": "2026-12-17T15:59:04Z"
     },
     "ROS": {
-      "hash": "f245324",
+      "hash": "50a04ff",
       "author": "emirarkali",
-      "msg": "Pin STM32 UDP transport to Ethernet and avoid stale source addresses",
-      "date": "2026-11-26T22:45:48Z"
+      "msg": "Quote off logging mode as a ROS parameter string",
+      "date": "2026-12-17T15:10:55Z"
     },
     "BRIDGE": {
-      "hash": "f245324",
+      "hash": "50a04ff",
       "author": "emirarkali",
-      "msg": "Pin STM32 UDP transport to Ethernet and avoid stale source addresses",
-      "date": "2026-11-26T22:45:48Z"
+      "msg": "Quote off logging mode as a ROS parameter string",
+      "date": "2026-12-17T15:10:55Z"
     },
     "PORTAL": {
-      "hash": "e0699ff",
+      "hash": "312eff3",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-17T03:10:41Z"
+      "date": "2026-12-17T10:04:48Z"
     },
     "RPI": {
       "hash": "2e6645f",
