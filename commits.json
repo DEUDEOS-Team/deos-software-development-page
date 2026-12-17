@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T20:44:10.836440+00:00",
+  "generated_at": "2026-12-17T23:56:43.084331+00:00",
   "commits": {
     "FW": {
-      "hash": "f58060d",
-      "author": "SepiJzadeh",
-      "msg": "feat(can_diagnostics_web): add per-node clickable fault query and refresh",
-      "date": "2026-12-17T16:59:47Z"
+      "hash": "1b50475",
+      "author": "emirarkali",
+      "msg": "docs: mandate GET_NODE_INFO handling in NEW_NODE_GUIDE and AI_CONTEXT",
+      "date": "2026-12-17T23:02:05Z"
     },
     "CORE": {
       "hash": "3891556",
@@ -14,10 +14,10 @@
       "date": "2026-12-08T21:26:16Z"
     },
     "PROTO": {
-      "hash": "175a729",
-      "author": "SepiJzadeh",
-      "msg": "feat(icd): add steering parameter IDs (0x0020-0x0022) and fault IDs (0x0200-0x0205)",
-      "date": "2026-12-17T06:52:23Z"
+      "hash": "1298e29",
+      "author": "emirarkali",
+      "msg": "feat(icd): add LoRa UART/AUX, Ethernet recv, remote escalation, subscribe rejection, and mode rejection fault IDs",
+      "date": "2026-12-17T22:47:48Z"
     },
     "CAN": {
       "hash": "9347dfa",
@@ -26,34 +26,34 @@
       "date": "2026-12-08T15:00:34Z"
     },
     "DOCS": {
-      "hash": "ef5a459",
-      "author": "SepiJzadeh",
-      "msg": "docs(icd): document steering mechanical params (0x0020-0x0022) and fault IDs (0x0200-0x0205)",
-      "date": "2026-12-17T06:52:25Z"
+      "hash": "da7e2d5",
+      "author": "emirarkali",
+      "msg": "docs(icd): document LoRa/ETH/Supervisor/Mode fault IDs (0x0066-0x0067, 0x0087, 0x00B8-0x00BB)",
+      "date": "2026-12-17T22:47:51Z"
     },
     "GCS": {
-      "hash": "3eb8b9e",
+      "hash": "634342c",
       "author": "Alper Bora",
-      "msg": "feat(linker,web-ui): add dynamic TTY port discovery and live port selector",
-      "date": "2026-12-17T15:59:04Z"
+      "msg": "fix(decoder,web-ui): separate message_class decoding, mirror bus/trace, and enforce telemetry filtering",
+      "date": "2026-12-17T22:27:59Z"
     },
     "ROS": {
-      "hash": "50a04ff",
+      "hash": "9f1efa8",
       "author": "emirarkali",
-      "msg": "Quote off logging mode as a ROS parameter string",
-      "date": "2026-12-17T15:10:55Z"
+      "msg": "feat(bridge): forward ROS 2 Empty heartbeat topic to Main STM32 and remove self-generated heartbeat",
+      "date": "2026-12-17T22:14:19Z"
     },
     "BRIDGE": {
-      "hash": "50a04ff",
+      "hash": "9f1efa8",
       "author": "emirarkali",
-      "msg": "Quote off logging mode as a ROS parameter string",
-      "date": "2026-12-17T15:10:55Z"
+      "msg": "feat(bridge): forward ROS 2 Empty heartbeat topic to Main STM32 and remove self-generated heartbeat",
+      "date": "2026-12-17T22:14:19Z"
     },
     "PORTAL": {
-      "hash": "6509f84",
+      "hash": "f1a8776",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-17T16:28:26Z"
+      "date": "2026-12-17T20:44:10Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,16 +62,16 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "f6f059e",
+      "hash": "9a326d1",
       "author": "emirarkali",
-      "msg": "feat(diag): authorize DIAG_TOOL on main_node CAN-FD and add active diagnosis_active_node with IMU subscription",
-      "date": "2026-12-15T16:13:15Z"
+      "msg": "feat(main_node): wire all warning/error log paths into global fault registry",
+      "date": "2026-12-17T22:48:15Z"
     },
     "LORA": {
-      "hash": "1af3c50",
+      "hash": "9a326d1",
       "author": "emirarkali",
-      "msg": "refactor(main_node): complete OOP/SOLID polish (copy guards, private callbacks, unified composition)",
-      "date": "2026-12-03T23:42:28Z"
+      "msg": "feat(main_node): wire all warning/error log paths into global fault registry",
+      "date": "2026-12-17T22:48:15Z"
     },
     "CAN_BUS": {
       "hash": "9347dfa",
@@ -98,22 +98,22 @@
       "date": "2026-12-17T06:52:40Z"
     },
     "BMS_GW": {
-      "hash": "0336cf6",
+      "hash": "5b36cfa",
       "author": "emirarkali",
-      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
-      "date": "2026-11-30T20:53:59Z"
+      "msg": "fix(bms_gateway): send INVALID_PARAMETER response on bad request len and arm CAN-FD bus-off hook before start",
+      "date": "2026-12-17T21:20:18Z"
     },
     "BMS1": {
-      "hash": "0336cf6",
+      "hash": "5b36cfa",
       "author": "emirarkali",
-      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
-      "date": "2026-11-30T20:53:59Z"
+      "msg": "fix(bms_gateway): send INVALID_PARAMETER response on bad request len and arm CAN-FD bus-off hook before start",
+      "date": "2026-12-17T21:20:18Z"
     },
     "BMS2": {
-      "hash": "0336cf6",
+      "hash": "5b36cfa",
       "author": "emirarkali",
-      "msg": "feat(traction): migrate to deos_state with MAIN_STM32 and DIAG_TOOL allowlist",
-      "date": "2026-11-30T20:53:59Z"
+      "msg": "fix(bms_gateway): send INVALID_PARAMETER response on bad request len and arm CAN-FD bus-off hook before start",
+      "date": "2026-12-17T21:20:18Z"
     }
   }
 }
