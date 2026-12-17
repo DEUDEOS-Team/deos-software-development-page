@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T16:28:26.518570+00:00",
+  "generated_at": "2026-12-17T20:44:10.836440+00:00",
   "commits": {
     "FW": {
-      "hash": "e621baa",
+      "hash": "f58060d",
       "author": "SepiJzadeh",
-      "msg": "feat(diag): align diagnosis bridge and web UI with DEOS Linker L2 framing",
-      "date": "2026-12-17T15:19:00Z"
+      "msg": "feat(can_diagnostics_web): add per-node clickable fault query and refresh",
+      "date": "2026-12-17T16:59:47Z"
     },
     "CORE": {
       "hash": "3891556",
@@ -50,10 +50,10 @@
       "date": "2026-12-17T15:10:55Z"
     },
     "PORTAL": {
-      "hash": "312eff3",
+      "hash": "6509f84",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-17T10:04:48Z"
+      "date": "2026-12-17T16:28:26Z"
     },
     "RPI": {
       "hash": "2e6645f",
