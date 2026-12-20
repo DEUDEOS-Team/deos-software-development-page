@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-19T22:22:51.548095+00:00",
+  "generated_at": "2026-12-20T01:22:43.367934+00:00",
   "commits": {
     "FW": {
-      "hash": "1b50475",
+      "hash": "501b6ee",
       "author": "emirarkali",
-      "msg": "docs: mandate GET_NODE_INFO handling in NEW_NODE_GUIDE and AI_CONTEXT",
-      "date": "2026-12-17T23:02:05Z"
+      "msg": "docs(icd): bump docs submodule (GET_NET_STATS moved to ICD_Network_Management)",
+      "date": "2026-12-19T23:28:32Z"
     },
     "CORE": {
-      "hash": "3891556",
+      "hash": "62c8f95",
       "author": "emirarkali",
-      "msg": "fix(state): guarantee SAFE transition and broadcast on E-STOP even if fault table is full",
-      "date": "2026-12-08T21:26:16Z"
+      "msg": "fix(diag): return UNSUPPORTED for unregistered transports and skip them in GET_NET_STATS list",
+      "date": "2026-12-19T23:02:37Z"
     },
     "PROTO": {
-      "hash": "1298e29",
+      "hash": "bea6940",
       "author": "emirarkali",
-      "msg": "feat(icd): add LoRa UART/AUX, Ethernet recv, remote escalation, subscribe rejection, and mode rejection fault IDs",
-      "date": "2026-12-17T22:47:48Z"
+      "msg": "feat(icd): add DEOS_CMD_DIAG_GET_NET_STATS (0x04) and 30-byte stats response payload",
+      "date": "2026-12-19T22:50:04Z"
     },
     "CAN": {
-      "hash": "9347dfa",
+      "hash": "0717d75",
       "author": "emirarkali",
-      "msg": "fix(can): install hardware RX filters for all registered hosted local nodes",
-      "date": "2026-12-08T15:00:34Z"
+      "msg": "feat(can): record CAN-FD queue-full drops and frame decode errors in DEOS net stats",
+      "date": "2026-12-19T22:50:16Z"
     },
     "DOCS": {
-      "hash": "da7e2d5",
+      "hash": "070818d",
       "author": "emirarkali",
-      "msg": "docs(icd): document LoRa/ETH/Supervisor/Mode fault IDs (0x0066-0x0067, 0x0087, 0x00B8-0x00BB)",
-      "date": "2026-12-17T22:47:51Z"
+      "msg": "docs(icd): move GET_NET_STATS (0x04) specification to ICD_Network_Management with cross-reference in ICD_Fault_Management",
+      "date": "2026-12-19T23:27:49Z"
     },
     "GCS": {
       "hash": "634342c",
@@ -50,10 +50,10 @@
       "date": "2026-12-17T22:14:19Z"
     },
     "PORTAL": {
-      "hash": "be3b91f",
+      "hash": "434bb04",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-19T19:21:39Z"
+      "date": "2026-12-19T22:22:51Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,22 +62,22 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "9a326d1",
+      "hash": "69977fc",
       "author": "emirarkali",
-      "msg": "feat(main_node): wire all warning/error log paths into global fault registry",
-      "date": "2026-12-17T22:48:15Z"
+      "msg": "feat(diag): implement per-transport network stats and GET_NET_STATS (0x04) across core, transports, and Web UI (#11)",
+      "date": "2026-12-19T22:50:45Z"
     },
     "LORA": {
-      "hash": "9a326d1",
+      "hash": "69977fc",
       "author": "emirarkali",
-      "msg": "feat(main_node): wire all warning/error log paths into global fault registry",
-      "date": "2026-12-17T22:48:15Z"
+      "msg": "feat(diag): implement per-transport network stats and GET_NET_STATS (0x04) across core, transports, and Web UI (#11)",
+      "date": "2026-12-19T22:50:45Z"
     },
     "CAN_BUS": {
-      "hash": "9347dfa",
+      "hash": "0717d75",
       "author": "emirarkali",
-      "msg": "fix(can): install hardware RX filters for all registered hosted local nodes",
-      "date": "2026-12-08T15:00:34Z"
+      "msg": "feat(can): record CAN-FD queue-full drops and frame decode errors in DEOS net stats",
+      "date": "2026-12-19T22:50:16Z"
     },
     "TRACTION": {
       "hash": "0f6394e",
@@ -92,10 +92,10 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "STEERING": {
-      "hash": "016c5d6",
-      "author": "SepiJzadeh",
-      "msg": "chore(steering): adopt canonical ICD parameter/fault IDs and bump protocol/docs submodules",
-      "date": "2026-12-17T06:52:40Z"
+      "hash": "0630536",
+      "author": "emirarkali",
+      "msg": "feat(main_node): add User USB CDC ACM diagnostic/mirror transport and remove Textual",
+      "date": "2026-12-17T15:50:56Z"
     },
     "BMS_GW": {
       "hash": "5b36cfa",
