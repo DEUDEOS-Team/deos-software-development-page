@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-24T08:41:17.164629+00:00",
+  "generated_at": "2026-12-24T15:57:43.679289+00:00",
   "commits": {
     "FW": {
-      "hash": "b172467",
+      "hash": "baf737d",
       "author": "emirarkali",
-      "msg": "feat(dummy_can): rewrite as Classic CAN brake_can_test bench controller for NUCLEO-H563ZI",
-      "date": "2026-12-22T15:31:47Z"
+      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
+      "date": "2026-12-24T14:49:41Z"
     },
     "CORE": {
-      "hash": "62c8f95",
+      "hash": "fc5501d",
       "author": "emirarkali",
-      "msg": "fix(diag): return UNSUPPORTED for unregistered transports and skip them in GET_NET_STATS list",
-      "date": "2026-12-19T23:02:37Z"
+      "msg": "feat(fault): add edge-triggered unicast FAULT_EVENT (0x05) push API",
+      "date": "2026-12-24T13:54:05Z"
     },
     "PROTO": {
-      "hash": "bea6940",
+      "hash": "38bef3b",
       "author": "emirarkali",
-      "msg": "feat(icd): add DEOS_CMD_DIAG_GET_NET_STATS (0x04) and 30-byte stats response payload",
-      "date": "2026-12-19T22:50:04Z"
+      "msg": "feat(motion): add DEOS_SERVICE_MOTION (0x09) unified/axis commands and remove SET_GEAR (0x04 reserved)",
+      "date": "2026-12-24T14:40:13Z"
     },
     "CAN": {
       "hash": "0717d75",
@@ -26,10 +26,10 @@
       "date": "2026-12-19T22:50:16Z"
     },
     "DOCS": {
-      "hash": "070818d",
+      "hash": "bb496b5",
       "author": "emirarkali",
-      "msg": "docs(icd): move GET_NET_STATS (0x04) specification to ICD_Network_Management with cross-reference in ICD_Fault_Management",
-      "date": "2026-12-19T23:27:49Z"
+      "msg": "Document DEOS_SERVICE_MOTION (0x09) and raw /cmd_vel bridge passthrough",
+      "date": "2026-12-24T14:47:55Z"
     },
     "GCS": {
       "hash": "634342c",
@@ -38,22 +38,22 @@
       "date": "2026-12-17T22:27:59Z"
     },
     "ROS": {
-      "hash": "0fda096",
+      "hash": "1c07a3e",
       "author": "emirarkali",
-      "msg": "Unify merged heartbeat callbacks and preserve topic compatibility",
-      "date": "2026-12-22T14:15:45Z"
+      "msg": "Remove Ackermann kinematics and forward raw /cmd_vel via DEOS_SERVICE_MOTION",
+      "date": "2026-12-24T14:43:30Z"
     },
     "BRIDGE": {
-      "hash": "0fda096",
+      "hash": "1c07a3e",
       "author": "emirarkali",
-      "msg": "Unify merged heartbeat callbacks and preserve topic compatibility",
-      "date": "2026-12-22T14:15:45Z"
+      "msg": "Remove Ackermann kinematics and forward raw /cmd_vel via DEOS_SERVICE_MOTION",
+      "date": "2026-12-24T14:43:30Z"
     },
     "PORTAL": {
-      "hash": "581672b",
+      "hash": "fa71232",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-24T01:59:06Z"
+      "date": "2026-12-24T08:41:17Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,10 +62,10 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "69977fc",
+      "hash": "baf737d",
       "author": "emirarkali",
-      "msg": "feat(diag): implement per-transport network stats and GET_NET_STATS (0x04) across core, transports, and Web UI (#11)",
-      "date": "2026-12-19T22:50:45Z"
+      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
+      "date": "2026-12-24T14:49:41Z"
     },
     "LORA": {
       "hash": "69977fc",
@@ -80,10 +80,10 @@
       "date": "2026-12-19T22:50:16Z"
     },
     "TRACTION": {
-      "hash": "0f6394e",
+      "hash": "baf737d",
       "author": "emirarkali",
-      "msg": "feat(apps): centralize endpoint SET_STATE + SAFE allowlist in vehicle/safety_config.h",
-      "date": "2026-12-08T21:26:52Z"
+      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
+      "date": "2026-12-24T14:49:41Z"
     },
     "BRAKE": {
       "hash": "1fed144",
@@ -92,28 +92,28 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "STEERING": {
-      "hash": "0630536",
+      "hash": "baf737d",
       "author": "emirarkali",
-      "msg": "feat(main_node): add User USB CDC ACM diagnostic/mirror transport and remove Textual",
-      "date": "2026-12-17T15:50:56Z"
+      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
+      "date": "2026-12-24T14:49:41Z"
     },
     "BMS_GW": {
-      "hash": "5b36cfa",
+      "hash": "6693a69",
       "author": "emirarkali",
-      "msg": "fix(bms_gateway): send INVALID_PARAMETER response on bad request len and arm CAN-FD bus-off hook before start",
-      "date": "2026-12-17T21:20:18Z"
+      "msg": "feat(fault,diag): add FAULT_EVENT (0x05), vehicle/topology.h, MAIN escalation fault record, and fix transport enum order",
+      "date": "2026-12-24T13:54:25Z"
     },
     "BMS1": {
-      "hash": "5b36cfa",
+      "hash": "6693a69",
       "author": "emirarkali",
-      "msg": "fix(bms_gateway): send INVALID_PARAMETER response on bad request len and arm CAN-FD bus-off hook before start",
-      "date": "2026-12-17T21:20:18Z"
+      "msg": "feat(fault,diag): add FAULT_EVENT (0x05), vehicle/topology.h, MAIN escalation fault record, and fix transport enum order",
+      "date": "2026-12-24T13:54:25Z"
     },
     "BMS2": {
-      "hash": "5b36cfa",
+      "hash": "6693a69",
       "author": "emirarkali",
-      "msg": "fix(bms_gateway): send INVALID_PARAMETER response on bad request len and arm CAN-FD bus-off hook before start",
-      "date": "2026-12-17T21:20:18Z"
+      "msg": "feat(fault,diag): add FAULT_EVENT (0x05), vehicle/topology.h, MAIN escalation fault record, and fix transport enum order",
+      "date": "2026-12-24T13:54:25Z"
     }
   }
 }
