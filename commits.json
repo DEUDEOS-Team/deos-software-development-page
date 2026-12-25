@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-24T21:14:44.006809+00:00",
+  "generated_at": "2026-12-25T01:26:40.004303+00:00",
   "commits": {
     "FW": {
-      "hash": "baf737d",
+      "hash": "134602d",
       "author": "emirarkali",
-      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
-      "date": "2026-12-24T14:49:41Z"
+      "msg": "fix(steering): enforce homing guard, clean SETPOINT DTCs, guard PARAM_WRITE broadcast, fix reverse Ackermann sign, and add Bus-Off recovery",
+      "date": "2026-12-24T21:16:56Z"
     },
     "CORE": {
-      "hash": "fc5501d",
+      "hash": "93efe6e",
       "author": "emirarkali",
-      "msg": "feat(fault): add edge-triggered unicast FAULT_EVENT (0x05) push API",
-      "date": "2026-12-24T13:54:05Z"
+      "msg": "feat: replace deos_fault with deos_dtc (eviction, no-downgrade, single-clear, 11B resp, 50ms, auto event)",
+      "date": "2026-12-24T20:36:24Z"
     },
     "PROTO": {
-      "hash": "38bef3b",
+      "hash": "a01ed30",
       "author": "emirarkali",
-      "msg": "feat(motion): add DEOS_SERVICE_MOTION (0x09) unified/axis commands and remove SET_GEAR (0x04 reserved)",
-      "date": "2026-12-24T14:40:13Z"
+      "msg": "feat: rename fault registry to DTC and unify DEOS_CMD_DIAG_DTC (0x01)",
+      "date": "2026-12-24T20:32:22Z"
     },
     "CAN": {
-      "hash": "0717d75",
+      "hash": "587fc06",
       "author": "emirarkali",
-      "msg": "feat(can): record CAN-FD queue-full drops and frame decode errors in DEOS net stats",
-      "date": "2026-12-19T22:50:16Z"
+      "msg": "feat: migrate CAN transport diagnostics to deos_dtc API",
+      "date": "2026-12-24T20:36:26Z"
     },
     "DOCS": {
-      "hash": "bb496b5",
+      "hash": "c36c232",
       "author": "emirarkali",
-      "msg": "Document DEOS_SERVICE_MOTION (0x09) and raw /cmd_vel bridge passthrough",
-      "date": "2026-12-24T14:47:55Z"
+      "msg": "docs: migrate ICDs and quick reference to unified DTC subsystem",
+      "date": "2026-12-24T20:35:54Z"
     },
     "GCS": {
       "hash": "634342c",
@@ -38,22 +38,22 @@
       "date": "2026-12-17T22:27:59Z"
     },
     "ROS": {
-      "hash": "1c07a3e",
+      "hash": "ce9d1a0",
       "author": "emirarkali",
-      "msg": "Remove Ackermann kinematics and forward raw /cmd_vel via DEOS_SERVICE_MOTION",
-      "date": "2026-12-24T14:43:30Z"
+      "msg": "fix(bridge): drive yaw_rate from IMU gyro, guard traction/steering sources, and ignore stub zero yaw_rate",
+      "date": "2026-12-24T21:16:58Z"
     },
     "BRIDGE": {
-      "hash": "1c07a3e",
+      "hash": "ce9d1a0",
       "author": "emirarkali",
-      "msg": "Remove Ackermann kinematics and forward raw /cmd_vel via DEOS_SERVICE_MOTION",
-      "date": "2026-12-24T14:43:30Z"
+      "msg": "fix(bridge): drive yaw_rate from IMU gyro, guard traction/steering sources, and ignore stub zero yaw_rate",
+      "date": "2026-12-24T21:16:58Z"
     },
     "PORTAL": {
-      "hash": "fec6965",
+      "hash": "1baee3c",
       "author": "github-actions[bot]",
       "msg": "chore(data): auto-sync responsibilities.json from deos-firmware and update commits [skip ci]",
-      "date": "2026-12-24T15:57:43Z"
+      "date": "2026-12-24T21:14:44Z"
     },
     "RPI": {
       "hash": "2e6645f",
@@ -62,28 +62,28 @@
       "date": "2026-11-26T16:44:42Z"
     },
     "MAIN": {
-      "hash": "baf737d",
+      "hash": "3cb6955",
       "author": "emirarkali",
-      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
-      "date": "2026-12-24T14:49:41Z"
+      "msg": "feat: migrate firmware apps, tools, and context to unified DTC subsystem",
+      "date": "2026-12-24T20:36:59Z"
     },
     "LORA": {
-      "hash": "69977fc",
+      "hash": "3cb6955",
       "author": "emirarkali",
-      "msg": "feat(diag): implement per-transport network stats and GET_NET_STATS (0x04) across core, transports, and Web UI (#11)",
-      "date": "2026-12-19T22:50:45Z"
+      "msg": "feat: migrate firmware apps, tools, and context to unified DTC subsystem",
+      "date": "2026-12-24T20:36:59Z"
     },
     "CAN_BUS": {
-      "hash": "0717d75",
+      "hash": "587fc06",
       "author": "emirarkali",
-      "msg": "feat(can): record CAN-FD queue-full drops and frame decode errors in DEOS net stats",
-      "date": "2026-12-19T22:50:16Z"
+      "msg": "feat: migrate CAN transport diagnostics to deos_dtc API",
+      "date": "2026-12-24T20:36:26Z"
     },
     "TRACTION": {
-      "hash": "baf737d",
+      "hash": "3cb6955",
       "author": "emirarkali",
-      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
-      "date": "2026-12-24T14:49:41Z"
+      "msg": "feat: migrate firmware apps, tools, and context to unified DTC subsystem",
+      "date": "2026-12-24T20:36:59Z"
     },
     "BRAKE": {
       "hash": "1fed144",
@@ -92,28 +92,28 @@
       "date": "2026-10-07T12:18:59Z"
     },
     "STEERING": {
-      "hash": "baf737d",
+      "hash": "134602d",
       "author": "emirarkali",
-      "msg": "Adopt DEOS_SERVICE_MOTION (0x09) across firmware apps, tools, and submodules",
-      "date": "2026-12-24T14:49:41Z"
+      "msg": "fix(steering): enforce homing guard, clean SETPOINT DTCs, guard PARAM_WRITE broadcast, fix reverse Ackermann sign, and add Bus-Off recovery",
+      "date": "2026-12-24T21:16:56Z"
     },
     "BMS_GW": {
-      "hash": "6693a69",
+      "hash": "e149677",
       "author": "emirarkali",
-      "msg": "feat(fault,diag): add FAULT_EVENT (0x05), vehicle/topology.h, MAIN escalation fault record, and fix transport enum order",
-      "date": "2026-12-24T13:54:25Z"
+      "msg": "fix(bms_gateway): fix invalid-meas DTC mask, temp slot indexing, alarm promotion order, and IWDG state guard",
+      "date": "2026-12-24T21:11:32Z"
     },
     "BMS1": {
-      "hash": "6693a69",
+      "hash": "e149677",
       "author": "emirarkali",
-      "msg": "feat(fault,diag): add FAULT_EVENT (0x05), vehicle/topology.h, MAIN escalation fault record, and fix transport enum order",
-      "date": "2026-12-24T13:54:25Z"
+      "msg": "fix(bms_gateway): fix invalid-meas DTC mask, temp slot indexing, alarm promotion order, and IWDG state guard",
+      "date": "2026-12-24T21:11:32Z"
     },
     "BMS2": {
-      "hash": "6693a69",
+      "hash": "e149677",
       "author": "emirarkali",
-      "msg": "feat(fault,diag): add FAULT_EVENT (0x05), vehicle/topology.h, MAIN escalation fault record, and fix transport enum order",
-      "date": "2026-12-24T13:54:25Z"
+      "msg": "fix(bms_gateway): fix invalid-meas DTC mask, temp slot indexing, alarm promotion order, and IWDG state guard",
+      "date": "2026-12-24T21:11:32Z"
     }
   }
 }
